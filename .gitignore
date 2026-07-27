@@ -121,3 +121,6 @@ test-results/
 .cache/
 tmp/
 temp/
+
+# Local planning notes
+todo.md
