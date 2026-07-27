@@ -1,8 +1,12 @@
+## Summary
+
+<!-- Briefly summarize the PR in one or two sentences. -->
+
 ## Related Issue
 
 <!-- Link the related issue, for example: Closes #123 -->
 
-## Summary
+## Changes
 
 <!-- What does this PR change, and why? -->
 
